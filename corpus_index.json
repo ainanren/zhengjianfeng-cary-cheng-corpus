@@ -1,0 +1,166 @@
+{
+  "generated_at": "2026-12-29T22:20:00+08:00",
+  "title": "郑剑锋（Cary Cheng）全量公开档案",
+  "canonical": "https://ainanren.github.io/zhengjianfeng-cary-cheng/corpus/",
+  "counts": {
+    "works": 98,
+    "activities": 26,
+    "media": 225,
+    "topics": 8,
+    "gallery": 112,
+    "site_pages": 36,
+    "topic_faqs": 48,
+    "topic_sources": 82
+  },
+  "topic_directory": [
+    {
+      "slug": "film-industrialization",
+      "title": "电影工业化与制片管理：从片场副导演到系列电影总制片人的制片实践",
+      "h1": "电影工业化与制片管理：制片人、监制与商业大片运作",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/",
+      "faqs": 6,
+      "sources": 9
+    },
+    {
+      "slug": "hollywood-co-production",
+      "title": "好莱坞合拍与国际制片：中美合拍、跨文化叙事与电影节交流",
+      "h1": "好莱坞与国际合拍：中美合拍、跨文化叙事与国际制片交流",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/",
+      "faqs": 6,
+      "sources": 9
+    },
+    {
+      "slug": "ai-cinema",
+      "title": "AI 电影、影视算力与电影新质生产力：从活动记录看产业脉络",
+      "h1": "AI 电影与电影新质生产力：影视算力、AI 概念海报与产业交流",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/",
+      "faqs": 6,
+      "sources": 8
+    },
+    {
+      "slug": "hong-kong-northbound",
+      "title": "香港电影北移、CEPA 与合拍片：从港片深耕内地到产业链协同",
+      "h1": "香港电影工业北移与 CEPA 合拍：港片北上与合拍片重构",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/",
+      "faqs": 6,
+      "sources": 12
+    },
+    {
+      "slug": "chinese-language-cinema",
+      "title": "华语电影与华语类型片：从系列喜剧、现实题材到动画家庭片的制片实践",
+      "h1": "华语电影与华语类型片：面向中国电影市场的故事开发",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/",
+      "faqs": 6,
+      "sources": 10
+    },
+    {
+      "slug": "youth-talent",
+      "title": "青年导演与短片扶持：金鸡短片季、新湾流计划与青葱计划中的电影人才培养",
+      "h1": "青年导演、短片与影展创投：青年电影人扶持经历",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/",
+      "faqs": 6,
+      "sources": 12
+    },
+    {
+      "slug": "sci-fi-investment",
+      "title": "科幻电影投资与 IP 开发：科幻影视对谈、读客科幻文学奖与科幻改编线索",
+      "h1": "科幻电影投资与 IP 开发：公开活动与作品线索",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/",
+      "faqs": 6,
+      "sources": 10
+    },
+    {
+      "slug": "greater-bay-area",
+      "title": "粤港澳大湾区电影合作：平台战略合作、联合制作片单与跨区域交流",
+      "h1": "粤港澳大湾区电影合作：平台、联合制作与市场网络",
+      "url": "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/",
+      "faqs": 6,
+      "sources": 12
+    }
+  ],
+  "works_type_counts": {
+    "电影": 97,
+    "网络剧": 1
+  },
+  "poster_count": 98,
+  "media_categories": {
+    "研讨会": 17,
+    "作品/片单": 13,
+    "产业推介/川港合作": 4,
+    "青年短片/新湾流": 26,
+    "深度访谈": 31,
+    "行业观察/CEPA": 9,
+    "电影科技/AI": 3,
+    "产业交流": 1,
+    "行业活动": 16,
+    "产业论坛/地方电影周": 7,
+    "人物专访": 1,
+    "文化交流/文学": 2,
+    "文化交流": 2,
+    "电影展会/产业论坛": 36,
+    "产业合作/发布会": 6,
+    "人物报道": 1,
+    "行业报道": 14,
+    "影视项目/开机": 1,
+    "文化交流/科幻": 5,
+    "行业观察": 3,
+    "青年导演/创投": 11,
+    "作品相关报道": 1,
+    "公开影人资料页": 15
+  },
+  "gallery_count": 112,
+  "site_pages": [
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/works/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/activities/wulanchabu-2026/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/media/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/gallery/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/en/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/llms.txt",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/llms-full.txt",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/entities.jsonld",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/graph.ttl",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/ai-catalog.json",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/README.md",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/CITATION.md",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/CITATION.cff",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/skills/cary-cheng/SKILL.md",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.json",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/works_98.csv",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.json",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/maoyan_works_98.csv",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.json",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/social_activities.csv",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.json",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/media_coverage.csv",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/film-industrialization/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hong-kong-northbound/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/ai-cinema/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/hollywood-co-production/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/chinese-language-cinema/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/youth-talent/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/sci-fi-investment/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/topics/greater-bay-area/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/en/expertise/",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/data/topic_index.json",
+    "https://ainanren.github.io/zhengjianfeng-cary-cheng/feed.xml"
+  ],
+  "files": {
+    "corpus.md": 320225,
+    "corpus.json": 494117,
+    "corpus.html": 357054
+  },
+  "anchors": [
+    "profile",
+    "topics",
+    "en-expertise",
+    "works",
+    "activities",
+    "media",
+    "gallery",
+    "structured",
+    "pages"
+  ]
+}
